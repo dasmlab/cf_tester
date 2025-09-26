@@ -15,20 +15,23 @@ Go 1.18+ (module-enabled)
 Network access to the target URL
 
 ## Build
-# clone the repo
+
+### clone the repo
 git clone https://your.git.host/youruser/cf_tester.git
 cd cf_tester
 
-# initialize modules and download deps (if any)
+### initialize modules and download deps (if any)
 go mod tidy
 
-# build binary
+### build binary
 go build -o cf-tester ./    # builds main package in the repo to ./cf-tester
-# OR build a specific file
-# go build -o cf-tester cfload.go
+
+### OR build a specific file
+
+go build -o cf-tester cfload.go
 
 
-You can also run without building:
+### You can also run without building:
 
 go run .
 # or
